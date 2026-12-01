@@ -1,0 +1,59 @@
+# ---- 登录凭据与本地环境 ----
+.env
+.env.*
+!.env.example
+cookie.txt
+cookie-reuse.txt
+*cookie*.txt
+!README.md
+
+# ---- 浏览器 Profile 与运行缓存 ----
+.chrome-profile/
+.chrome-reuse/
+.chrome-*/
+*.log
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Node.js ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- 抓取数据与临时产物 ----
+.tmp_try.py
+cdp_cookie.mjs
+reuse_probe.mjs
+data/
+data-*/
+data_*/
+output/
+outputs/
+tmp/
+temp/
+.tmp/
+*.jsonl
+*.csv
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.bak-*
+*.tmp
+*~
+
+# ---- 编辑器与系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
